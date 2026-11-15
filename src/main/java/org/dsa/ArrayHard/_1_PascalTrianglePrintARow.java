@@ -37,6 +37,7 @@ public class _1_PascalTrianglePrintARow {
     }
 
     private static void bruteForce() {
+        System.out.println("Brute");
         int row = 6;
         int res = 1;
         for (int col = 1; col <= row; col++) {

@@ -1,43 +1,44 @@
 package org.dsa.ArrayEasy;
 
+import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
 public class _10_FindingMissingNumberInArray {
     public static void main(String[] args) {
-        int array[] = {1,2,4,5};
-        Set<Integer> set = new HashSet<>();
-        // add array numbers to set
-        for(int num: array){
-            set.add(num);
-        }
-        int n = array.length;
-        for (int i = 1; i < n; i++) {
-            if(!set.contains(i))
-            {
-                System.out.println(i);
-                break;
-            }
+        int array[] = {0,1, 2, 4, 5};
+        System.out.println(approach1(array));
+        System.out.println(approach2(array));
+        System.out.println(approach3(array));
+        
+    }
 
+    private static int approach3(int[] nums) {
+        int xor = nums.length;
+        for(int i = 0; i<nums.length; i++){
+            xor = xor^i^nums[i];
         }
-    // O(n) no extra space
-        int arrSum = 0;
-        for (int i = 0; i < n; i++) {
-            arrSum += array[i];
-        }
-        n = n+1; // coz actual n is = n+1, coz of missing number
-        int actualSum = (n*(n+1))/2;
-        int res = actualSum-arrSum;
-        System.out.println("missing number: "+res);
+        return xor;
+    }
 
-        // another approach:
-        // XOR approach
-        n = array.length;
-        int xor = 1;
-        for (int i = 1; i <n; i++) {
-            xor = i^array[i];
+    private static int approach2(int[] nums) {
+        HashSet<Integer> hash = new HashSet();
+        for(int num: nums){
+            hash.add(num);
         }
-        xor = xor^(n+1);
-        System.out.println(xor);
+        for(int i = 0; i< nums.length; i++){
+            if(!hash.contains(i))
+                return i;
+        }
+        return nums.length;
+    }
+
+    private static int approach1(int[] nums) {
+        Arrays.sort(nums);
+        for(int i = 0; i<nums.length; i++){
+            if(nums[i] != i)
+                return i;
+        }
+        return nums.length;
     }
 }
