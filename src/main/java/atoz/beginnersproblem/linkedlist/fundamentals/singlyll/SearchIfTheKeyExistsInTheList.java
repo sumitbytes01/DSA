@@ -1,4 +1,4 @@
-package atoz.beginnersproblem.linkedlist.fundamentals;
+package atoz.beginnersproblem.linkedlist.fundamentals.singlyll;
 
 public class SearchIfTheKeyExistsInTheList {
     static void main() {

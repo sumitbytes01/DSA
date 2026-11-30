@@ -1,8 +1,8 @@
-package atoz.beginnersproblem.linkedlist.fundamentals;
+package atoz.beginnersproblem.linkedlist.fundamentals.singlyll;
 
 public class Node {
-    int data;
-    Node next;
+    public int data;
+    public Node next;
 
     public Node(int data, Node node){
         this.data = data;

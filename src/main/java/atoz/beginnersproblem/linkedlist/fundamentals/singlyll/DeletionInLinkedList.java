@@ -1,4 +1,4 @@
-package atoz.beginnersproblem.linkedlist.fundamentals;
+package atoz.beginnersproblem.linkedlist.fundamentals.singlyll;
 
 public class DeletionInLinkedList {
     static void main() {
