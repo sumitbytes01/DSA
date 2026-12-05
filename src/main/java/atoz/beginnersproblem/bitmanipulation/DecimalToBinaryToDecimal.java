@@ -11,7 +11,7 @@
         }
 
         private static int binaryToDecimal() {
-            // Time Complexity	O(log₁₀ N)
+            // Time Complexity	O(log₁₀ n)
             // Space Complexity	O(1)
             int binaryNum = 1101;
             int pow2 = 1;

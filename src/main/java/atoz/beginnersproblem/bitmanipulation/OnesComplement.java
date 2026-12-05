@@ -13,6 +13,7 @@ public class OnesComplement {
         binaryNum.reverse();
         System.out.println(binaryNum); // 1101
         StringBuilder onesComplement = new StringBuilder();
+        // flip without reversing
         for(int i = 0; i<binaryNum.length(); i++) {
             if(binaryNum.charAt(i) == '1')
                 onesComplement.append(0);
